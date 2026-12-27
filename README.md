@@ -102,15 +102,6 @@ Result files: [Q1a](outputs/q1a_markup_summary.csv), [Q1b](outputs/q1b_median_ma
 
 ---
 
-## Limitations
-
-* Covers the 65% of brands that have a Jan Aushadhi match, not the whole market.
-* Some source prices look wrong; medians and percentiles reduce the effect.
-* About 400 rows of the Jan Aushadhi PDF were lost in conversion.
-* The savings basket is an example. A high manufacturer percentage doesn't prove overcharging.
-
----
-
 ## Data sources
 
 * Kaggle: *A-Z Medicines Dataset of India* (not in the repo).
