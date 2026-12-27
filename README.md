@@ -17,7 +17,7 @@ I could compare 100,513 branded tablets and capsules with a Jan Aushadhi price.
 
 ![Yearly cost of 8 common medicines, brand vs Jan Aushadhi](outputs/chart_yearly_savings.png)
 
-Full results are in [`outputs/`](outputs/): [top 20 salts by markup](outputs/q2_top_markup_salts.csv), [yearly savings per medicine](outputs/q3_annual_savings.csv), [manufacturer tiers](outputs/q4_manufacturer_tiers.csv) and [price spread per salt](outputs/q5_price_spread.csv). This is a price comparison, not medical advice.
+Full results are in [`outputs/`](outputs/): [overall markup](outputs/q1a_markup_summary.csv) and [median](outputs/q1b_median_markup.csv), [top 20 salts by markup](outputs/q2_top_markup_salts.csv), [yearly savings per medicine](outputs/q3_annual_savings.csv), [manufacturer tiers](outputs/q4_manufacturer_tiers.csv) and [price spread per salt](outputs/q5_price_spread.csv). This is a price comparison, not medical advice.
 
 ## How I did it
 
@@ -43,7 +43,7 @@ Getting the key right took most of the time. The share of brands I could match w
 ## Files
 
 - `sql/` the scripts in order, plus a `scratch/` folder for experiments
-- `outputs/` the result files (Q2 to Q5) and the charts
+- `outputs/` the result files (Q1 to Q5) and the charts
 - `learning_notes/` notes I made while learning SQL
 - `data/` the raw files (not in the repo)
 
