@@ -1,6 +1,6 @@
 # Same medicine, how much more? Branded vs Jan Aushadhi prices
 
-This is my first SQL project. Many people pay for a brand name when the same salt and strength is sold much cheaper under the government's Jan Aushadhi scheme. I wanted to see how big that difference really is. I used MySQL 8.0, a Kaggle dataset of Indian medicines (about 254,000 rows) and the Jan Aushadhi price list.
+Many people pay for a brand name when the same salt and strength is sold much cheaper under the government's Jan Aushadhi scheme. I wanted to see how big that difference really is. I used MySQL 8.0, a Kaggle dataset of Indian medicines (about 254,000 rows) and the Jan Aushadhi price list.
 
 ## What I found
 
