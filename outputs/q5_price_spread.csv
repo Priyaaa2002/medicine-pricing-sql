@@ -1,0 +1,16 @@
+salt_key,brands,p10_ppu,p90_ppu,spread_ratio
+"salbutamol 4mg",10,0.16,4.00,25.32
+"prednisolone 5mg",32,0.40,6.90,17.21
+"famotidine 40mg",46,0.33,4.99,15.04
+"ibuprofen 200mg",13,0.33,4.03,12.36
+"ropinirole 1mg",10,1.50,16.00,10.67
+"mifepristone 200mg",33,40.00,387.33,9.68
+"sildenafil 50mg",139,3.34,31.25,9.36
+"ibandronic acid 150mg",19,49.50,426.00,8.61
+"salbutamol 2mg",13,0.14,1.08,7.78
+"doxycycline 100mg",135,1.09,7.80,7.14
+"sildenafil 100mg",174,7.20,49.50,6.88
+"domperidone 10mg + ranitidine 150mg",63,0.58,3.80,6.57
+"metronidazole 400mg",26,0.64,4.00,6.27
+"chlorzoxazone 250mg + paracetamol 500mg",10,2.25,13.65,6.07
+"valsartan 40mg",10,1.80,10.74,5.97
