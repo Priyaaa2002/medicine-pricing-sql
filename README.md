@@ -1,8 +1,5 @@
 # Same Medicine, How Much More? Branded vs Jan Aushadhi Prices
 
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)](#)
-[![SQL](https://img.shields.io/badge/SQL-CTEs%20%7C%20Window%20Functions-green)](#)
-
 ![Summary](outputs/hero_summary.png)
 
 ---
@@ -17,9 +14,16 @@ It answers five questions: how much more brands cost, which salts and manufactur
 
 ## Why this project exists / What problem it solves
 
-The two price lists name the same medicine differently, so they can't be compared directly. This project:
+The two price lists name the same medicine differently, so they can't be compared directly:
 
-1. Cleans both sources and builds a **matching key** (`salt_key`) from salt and strength.
+| Source | How telmisartan 40mg appears |
+|---|---|
+| Jan Aushadhi | `Telmisartan Tablets IP 40mg` |
+| Branded (Kaggle) | `Telmisartan (40mg)` |
+
+This project:
+
+1. Cleans both sources into one matching key (`salt_key`), here `telmisartan 40mg`, which matches 936 brands to its Jan Aushadhi price.
 2. Joins them into one comparison table, `price_comparison`.
 3. Answers each question with a documented query in `sql/04_analysis_queries.sql`.
 
@@ -27,11 +31,9 @@ The two price lists name the same medicine differently, so they can't be compare
 
 ## Key findings
 
-* The typical (median) brand costs **3.44×** its Jan Aushadhi equivalent per unit. 85% of brands cost at least 2× more, 24% at least 5×, 2.5% at least 10×.
+* The typical (median) brand costs **3.44×** its Jan Aushadhi equivalent per unit: 85% of brands cost at least 2× more, 24% at least 5×, 2.5% at least 10×.
 * **Eight common chronic medicines would cost ₹12,566 a year less** on Jan Aushadhi (one tablet a day, typical brand).
-* Highest typical markups by salt: temozolomide 250mg (29.9×), sildenafil 20mg (29.0×).
 * Among manufacturers with 50+ brands, up to **71%** of their brands sit in the most marked-up quarter of the market (baseline 25%).
-* The widest gap between brands of one medicine is about **25×** (10th to 90th percentile).
 
 ![Markup distribution](outputs/chart_markup_distribution.png)
 
@@ -64,6 +66,19 @@ raw_jan_aushadhi (2,031) ────────► clean_jan_aushadhi (946) �
 * **Scope:** plain tablets and capsules, no discontinued brands, no SR / dispersible / chewable forms.
 * **Matching key:** lower-case, remove brackets and salt-form words (hydrochloride, sodium...), tidy strengths ("100 mg" to "100mg"), sort multi-salt names A-Z so "A + B" equals "B + A".
 * **Match rate:** improved from 47.5% to **65.3%** by fixing salt-form words, brackets and a regex escaping bug. The rest mostly has no Jan Aushadhi equivalent.
+
+
+Two patterns from `sql/03` and `sql/04` that carry most of the work:
+
+```sql
+-- same key for "A + B" and "B + A"; strip salt-form words but keep "sodium chloride"
+REGEXP_REPLACE(c1, '\\b((di|mono)?hydrochloride|sodium|potassium)\\b(?! chloride)', '')
+CASE WHEN c2 = '' THEN c1
+     ELSE CONCAT(LEAST(c1, c2), ' + ', GREATEST(c1, c2)) END AS salt_key
+
+-- median in MySQL (no MEDIAN()): average the middle row(s)
+WHERE rn IN (FLOOR((total + 1) / 2), CEIL((total + 1) / 2))
+```
 
 ---
 
