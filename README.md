@@ -32,12 +32,10 @@ This project:
 ## Key findings
 
 * The typical (median) brand costs **3.44×** its Jan Aushadhi equivalent per unit: 85% of brands cost at least 2× more, 24% at least 5×, 2.5% at least 10×.
-* **Eight common chronic medicines would cost ₹12,566 a year less** on Jan Aushadhi (one tablet a day, typical brand).
+* **Eight common chronic medicines would cost ₹12,566 a year less** on Jan Aushadhi (one tablet a day, typical = median brand; prices for one salt vary a lot between brands, so a cheaper brand saves less).
 * Among manufacturers with 50+ brands, up to **71%** of their brands sit in the most marked-up quarter of the market (baseline 25%).
 
 ![Markup distribution](outputs/chart_markup_distribution.png)
-
-![Yearly savings](outputs/chart_yearly_savings_v2.png)
 
 ---
 
