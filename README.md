@@ -108,7 +108,6 @@ Result files: [Q1a](outputs/q1a_markup_summary.csv), [Q1b](outputs/q1b_median_ma
 * Some source prices look wrong; medians and percentiles reduce the effect.
 * About 400 rows of the Jan Aushadhi PDF were lost in conversion.
 * The savings basket is an example. A high manufacturer percentage doesn't prove overcharging.
-* This is a price comparison, not medical advice.
 
 ---
 
