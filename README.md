@@ -12,7 +12,7 @@ It answers five questions: how much more brands cost, which salts and manufactur
 
 ---
 
-## Why this project exists / What problem it solves
+## What problem it solves
 
 The two price lists name the same medicine differently, so they can't be compared directly:
 
