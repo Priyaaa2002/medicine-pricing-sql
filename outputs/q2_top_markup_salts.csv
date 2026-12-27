@@ -1,0 +1,61 @@
+salt_key,median_markup,name,manufacturer_name,brand_ppu,markup,rn
+"temozolomide 250mg",29.89,"Acozolo 250 Capsule","Accord Pharmaceuticals",5104.0000,39.32,1
+"temozolomide 250mg",29.89,"Imozide 250mg Capsule","Sun Pharmaceutical Industries Ltd",4783.9660,36.86,2
+"temozolomide 250mg",29.89,"Temonat 250mg Capsule","Natco Pharma Ltd",4759.0000,36.66,3
+"sildenafil 20mg",28.97,"Vasosure Tablet","Lupin Ltd",28.9900,44.19,1
+"sildenafil 20mg",28.97,"Assurans Tablet","Cipla Ltd",23.3393,35.58,2
+"sildenafil 20mg",28.97,"Penegra Pah Tablet","Zydus Cadila",20.0000,30.49,3
+"glimepiride 0.5mg",18.45,"Zoryl 0.5 Tablet","Intas Pharmaceuticals Ltd",6.6667,20.33,1
+"glimepiride 0.5mg",18.45,"Zoryl 0.5mg Tablet","Intas Pharmaceuticals Ltd",6.3000,19.21,2
+"glimepiride 0.5mg",18.45,"GP 0.5 Tablet","USV Ltd",6.0500,18.45,3
+"molnupiravir 200mg",14.67,"Monuript 200mg Capsule","Kript Pharmaceuticals Private Limited",72.0000,19.20,1
+"molnupiravir 200mg",14.67,"Molnumize 200mg Capsule","Torrent Pharmaceuticals Ltd",69.0000,18.40,2
+"molnupiravir 200mg",14.67,"Molnutor 200mg Capsule","Torrent Pharmaceuticals Ltd",69.0000,18.40,3
+"tadalafil 5mg",14.67,"High Tide 5 Tablet MD","AMPS Biotech Pvt Ltd",27.7000,24.62,1
+"tadalafil 5mg",14.67,"Tadaflo 5 Tablet","Cipla Ltd",26.8413,23.86,2
+"tadalafil 5mg",14.67,"Modula Tablet","Sun Pharmaceutical Industries Ltd",23.6000,20.98,3
+"empagliflozin 10mg",13.68,"Gibtulio 10mg Tablet","Lupin Ltd",51.3000,13.68,1
+"empagliflozin 10mg",13.68,"Jardiance 10mg Tablet","Boehringer Ingelheim",51.3000,13.68,2
+"empagliflozin 10mg",13.68,"Oboravo 10mg Tablet","Cipla Ltd",51.3000,13.68,3
+"sacubitril 24mg + valsartan 26mg",11.62,"Vymada 50mg Tablet","Novartis India Ltd",84.1071,12.46,1
+"sacubitril 24mg + valsartan 26mg",11.62,"Neptaz 24mg/26mg Tablet","Mankind Pharma Ltd",78.5714,11.64,2
+"sacubitril 24mg + valsartan 26mg",11.62,"Neptaz 50mg Tablet","Mankind Pharma Ltd",78.5714,11.64,3
+"tadalafil 2.5mg",11.51,"Efil 2.5mg Tablet","Sanzyme Ltd",14.6340,15.60,1
+"tadalafil 2.5mg",11.51,"Edrive-T 2.5 Tablet","Innovcare Lifesciences Pvt Ltd",11.3000,12.05,2
+"tadalafil 2.5mg",11.51,"Ciafill 2.5 Tablet","Medisra Pharma Pvt Ltd",11.0000,11.73,3
+"sildenafil 100mg",11.35,"Viagra 100mg Tablet","Pfizer Ltd",527.5000,204.46,1
+"sildenafil 100mg",11.35,"Caverta 100 Tablet","Sun Pharmaceutical Industries Ltd",92.5000,35.85,2
+"sildenafil 100mg",11.35,"Penegra 100 Tablet","Zydus Cadila",88.8625,34.44,3
+"anastrozole 1mg",11.30,"Arimidex 1mg Tablet",AstraZeneca,245.3571,55.76,1
+"anastrozole 1mg",11.30,"Azelon 1mg Tablet","Vhb Life Sciences Inc",105.7143,24.03,2
+"anastrozole 1mg",11.30,"Lilmantro 1mg Tablet","Eli Lilly and Company India Pvt Ltd",97.0000,22.05,3
+"tadalafil 10mg",11.00,"Cialis 10mg Tablet","Lupin Ltd",548.0000,233.69,1
+"tadalafil 10mg",11.00,"Science Of Him Tadalafil 10mg Tablet","Aniksan Healthcare Pvt Ltd",74.7500,31.88,2
+"tadalafil 10mg",11.00,"High Tide 10 Tablet MD","AMPS Biotech Pvt Ltd",69.2500,29.53,3
+"imatinib mesylate 400mg",10.89,"Imatinate 400 Capsule","Khandelwal Laboratories Pvt Ltd",885.9400,38.18,1
+"imatinib mesylate 400mg",10.89,"Cadinib 400mg Tablet","Cadila Pharmaceuticals Ltd",367.5150,15.84,2
+"imatinib mesylate 400mg",10.89,"Sibanib Tablet","Siba Lifesciences",365.0000,15.73,3
+"tadalafil 20mg",10.58,"Cialis 20mg Tablet","Lupin Ltd",548.0000,128.79,1
+"tadalafil 20mg",10.58,"Tadonis 20mg Tablet","Adonis Phytoceuticals Pvt Ltd",150.0000,35.25,2
+"tadalafil 20mg",10.58,"Megalis 20 Tablet","Macleods Pharmaceuticals Pvt Ltd",97.7500,22.97,3
+"voriconazole 200mg",10.39,"Vfend 200mg Tablet","Pfizer Ltd",2006.4686,24.46,1
+"voriconazole 200mg",10.39,"Voritrop 200mg Tablet","Intas Pharmaceuticals Ltd",1240.0000,15.12,2
+"voriconazole 200mg",10.39,"Vorier 200mg Tablet","Zydus Cadila",1181.2500,14.40,3
+"glimepiride 4mg",10.30,"Tyrael 4mg Tablet","Taj Pharma India Ltd",28.3100,34.32,1
+"glimepiride 4mg",10.30,"Azulix 4 Tablet","Torrent Pharmaceuticals Ltd",19.6150,23.78,2
+"glimepiride 4mg",10.30,"Glimy 4 Tablet","Dr Reddy's Laboratories Ltd",17.8000,21.58,3
+"empagliflozin 25mg",10.05,"Gibtulio 25mg Tablet","Lupin Ltd",62.2000,10.05,1
+"empagliflozin 25mg",10.05,"Jardiance 25mg Tablet","Boehringer Ingelheim",62.2000,10.05,2
+"empagliflozin 25mg",10.05,"Oboravo 25mg Tablet","Cipla Ltd",62.2000,10.05,3
+"letrozole 2.5mg",9.97,"Femara 2.5mg Tablet","Novartis India Ltd",46.5660,14.61,1
+"letrozole 2.5mg",9.97,"Letoval Tablet","Sun Pharmaceutical Industries Ltd",45.7700,14.36,2
+"letrozole 2.5mg",9.97,"Letroz Tablet","Sun Pharmaceutical Industries Ltd",45.7700,14.36,3
+"glimepiride 3mg",9.74,"Zoryl 3mg Tablet","Intas Pharmaceuticals Ltd",16.7000,24.52,1
+"glimepiride 3mg",9.74,"Glimy 3 Tablet","Dr Reddy's Laboratories Ltd",15.5000,22.76,2
+"glimepiride 3mg",9.74,"Amaryl 3mg Tablet","Sanofi India  Ltd",14.6143,21.46,3
+"midodrine 2.5mg",9.70,"Inramed 2.5 Tablet","Mylan Pharmaceuticals Pvt Ltd",95.0000,18.43,1
+"midodrine 2.5mg",9.70,"Midora Tablet","Dr Reddy's Laboratories Ltd",77.0000,14.93,2
+"midodrine 2.5mg",9.70,"Midores 2.5 Tablet","Chemo Healthcare Pvt Ltd",75.0000,14.55,3
+"atorvastatin 80mg",8.84,"Atorva 80 Tablet","Zydus Cadila",64.4250,19.64,1
+"atorvastatin 80mg",8.84,"CAAT 80 Tablet",Abbott,64.3370,19.61,2
+"atorvastatin 80mg",8.84,"Atorva 80 MD Tablet","Zydus Cadila",58.5700,17.85,3

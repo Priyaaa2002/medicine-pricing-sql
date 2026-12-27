@@ -1,0 +1,7 @@
+# raw data is large and not mine to redistribute
+data/*.csv
+data/*.pdf
+
+# my working notes
+PROGRESS.md
+PROJECT_CHECKLIST.html
