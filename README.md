@@ -49,7 +49,6 @@ This project:
 | `sql/04_analysis_queries.sql` | `price_comparison`, match rate, Q1 to Q5 |
 | `sql/scratch/` | Experiments |
 | `outputs/` | Result CSVs (Q1 to Q5) and charts |
-| `learning_notes/` | Notes I made while learning SQL |
 
 ---
 
